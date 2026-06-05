@@ -35,12 +35,34 @@ This system includes role-based dashboards for Admin, HR, and Employee users. It
 
 ## Screenshots
 
-_Add screenshot files to the `screenshots/` folder and update these links._
+### Landing & Auth
+![Landing](screenshots/landing.png)
+![Login](screenshots/login.png)
+![Register](screenshots/register.png)
 
-- `screenshots/landing-page.png`
-- `screenshots/hr-dashboard.png`
-- `screenshots/employee-dashboard.png`
-- `screenshots/analytics.png`
+### HR Dashboard
+![HR Home](screenshots/hr_home.png)
+![Manage Employees](screenshots/hr_employees.png)
+![Attendance](screenshots/hr_attendance.png)
+![Leave Management](screenshots/hr_leave.png)
+![Payroll](screenshots/hr_payroll.png)
+![Performance](screenshots/hr_performance.png)
+![Recruitment](screenshots/hr_recruitment.png)
+![Analytics](screenshots/hr_analytics.png)
+![AI Insights](screenshots/hr_ai_insights.png)
+![Announcements](screenshots/hr_announcements.png)
+
+### Employee Portal
+![Employee Home](screenshots/emp_home.png)
+![My Attendance](screenshots/emp_attendance.png)
+![Leave Requests](screenshots/emp_leave.png)
+![Payroll](screenshots/emp_payroll.png)
+![Performance Review](screenshots/emp_performance.png)
+![Profile](screenshots/emp_profile.png)
+![Announcements](screenshots/emp_announcements.png)
+
+### Job Portal
+![Jobs](screenshots/jobs.png)
 
 ## Setup Instructions
 
