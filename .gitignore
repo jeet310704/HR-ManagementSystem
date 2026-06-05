@@ -1,0 +1,8 @@
+node_modules
+node_modules/
+/node_modules
+desktop.ini
+*.log
+__pycache__/
+*.pyc
+*.pkl
